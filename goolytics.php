@@ -1,13 +1,14 @@
 <?php 
 /*
 Plugin Name: Goolytics - Simple Google Analytics
-Version: 1.1.4
-Plugin URI: https://wordpress.org/plugins/goolytics-simple-google-analytics/
 Description: A simple Google Analytics solution that works without slowing down your WordPress installation.
-Author: Oliver Schl&ouml;be
-Author URI: https://www.schloebe.de/
+Plugin URI:	 https://wordpress.org/plugins/goolytics-simple-google-analytics/
+Version:	 1.1.5
+Author: 	 Oliver Schl&ouml;be
+Author URI:  https://www.schloebe.de/
 Text Domain: goolytics-simple-google-analytics
 Domain Path: /languages
+License:	 GPL2
 
 Copyright 2013-2026 Oliver Schlöbe (email : wordpress@schloebe.de)
 
@@ -38,7 +39,7 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 /**
  * Define the plugin version
  */
-const GOOLYTICSVERSION = "1.1.4";
+const GOOLYTICSVERSION = "1.1.5";
 
 
 /** 
@@ -114,8 +115,6 @@ class Goolytics {
  	*/
 	public function admin_init() {
 		global $pagenow;
-		
-		if ( !function_exists("add_action") ) return;
 		
 		register_setting(self::_NAMESPACE, 'goolytics_web_property_id', array(
 			'type' => 'string',

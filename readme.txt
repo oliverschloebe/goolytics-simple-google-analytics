@@ -2,8 +2,9 @@
 Contributors: Alphawolf
 Donate link: https://www.schloebe.de/donate/
 Tags: analytics, web tracking, dsgvo, gdpr, usercentrics
-Requires at least: 3.0
-Tested up to: 7.1
+Requires at least: 6.7
+Tested up to: 7.2
+Requires PHP: 7.4
 Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -44,6 +45,10 @@ None. Yet.
 1. Installation finished.
 
 == Changelog ==
+
+= 1.1.5 =
+* Minimum required WordPress version is now 6.7
+* WordPress 7.2 compatibility
 
 = 1.1.4 =
 * WordPress 7.1 compatibility
